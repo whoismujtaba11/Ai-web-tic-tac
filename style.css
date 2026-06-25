@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'MyCustomFont'; /* This is the name tag you will use later */
-    src: url('custom font.ttf') format('truetype');
+    src: url('Heming Variable.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
@@ -29,6 +29,12 @@ display : flex;
   margin: 12px;
   cursor: pointer;
   transition: background-color 0.3s ease;
+  font-family: 'MyCustomFont', sans-serif;
+  font-size: 150px;           /* Makes your custom font 'X' nice and large */
+  color: #333333;            /* A sleek dark grey/black for the X */
+  display: flex;             /* Flexbox centers the X perfectly inside the box */
+  justify-content: center;   
+  align-items: center; 
 }
 .box:hover{
   background-color: #88BDA4;
