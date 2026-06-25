@@ -8,7 +8,7 @@
 .row{
 display : flex;
 }
-.grid{
+.back{
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -48,6 +48,7 @@ display : flex;
   padding-bottom: 10px !important;
   font-family: 'MyCustomFont', sans-serif;
   background-color: #659287;
+  /* background: linear-gradient(to bottom, #659287 0%, #659287 60%, #88BDA4 100%) */
 }
 .navbar ul{
   font-family: 'MyCustomFont', sans-serif;
@@ -70,4 +71,10 @@ display : flex;
 .navbar a:hover{
   color: white;
 }
-
+.grid{
+  margin-top: 50px !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
